@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Descompactar o zip do app
-        run: unzip -o acoci-app.zip
+        run: unzip -gabarito-deck-pdf-projeto (1).zip
 
       - uses: actions/setup-node@v4
         with:
